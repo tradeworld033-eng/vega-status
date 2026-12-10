@@ -1,4 +1,4 @@
 {
-  "halt_all": false,
-  "revoked_machine_ids": ["C8E875EC-441A-B27E-A08CFD7FF593"]
+  "halt_all": true,
+  "revoked_machine_ids": []
 }
