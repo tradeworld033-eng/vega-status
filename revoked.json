@@ -1,4 +1,1 @@
-{
-  "halt_all": false,
-  "revoked_machine_ids": []
-}
+{"halt_all": false, "revoked_machine_ids": []}
